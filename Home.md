@@ -10,9 +10,12 @@
 2. Bag of 100 M3 x 8mm HEX CAP SCREWS
 3. Bag of 100 M3 HEX NYLOCKS NUTS
 4. Bag of 4 15MM GEARBOX MOTION BRACKET
+5. 2 Packs of 2 15MM EXTRUSION - 150MM - 45DEGREE ENDS
+6. Bag of 8 BRACKET, 60 DEGREE
 
 ## Build Instructions
-1. Assemble triangle frame using 3x 15mm extrusion - 150mm - 45degree ends with 6x 60-degree brackets. Attach using 24xM3-8mm screws with nylock m3 nuts.
+1. a. Attach 1 15mm gearbox motion bracket to center of each 15mm extrusion - 150m - 45degree ends using 24xM3-8mm screws with nylock m3 nuts. 
+b. Assemble triangle frame using 3x extrusion assemblies and 6x 60-degree brackets. Attach using 24xM3-8mm screws with nylock m3 nuts.
 ![image](https://user-images.githubusercontent.com/90653423/167327293-fa4a5efe-2847-498c-982d-7682e07e32a3.png)
 
 2. 
