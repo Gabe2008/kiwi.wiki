@@ -11,4 +11,6 @@ Welcome to the kiwi wiki!
 
 # Build Instructions
 1. Assemble triangle frame using 3x 15mm extrusion - 150mm - 45degree ends with 6x 60-degree brackets. Attach using 24xM3-8mm screws with nylock m3 nuts.
+![image](https://user-images.githubusercontent.com/90653423/167327293-fa4a5efe-2847-498c-982d-7682e07e32a3.png)
+
 2. 
