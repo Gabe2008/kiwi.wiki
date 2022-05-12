@@ -25,4 +25,5 @@
 2. Attach 1 core hex motor to each gearbox motion bracket using 2 M3-8mm screws. Put a hex shaft, 5mm x 90mm in each motor. On the inside end of the shaft place a slim shaft collar and tighten it using 1.5mm allen wrench. On the outside, attach 2 90mm omni wheels offset from each other. On the very outside of the shaft place another slim shaft collar and tighten.
 ![IMG-4118](https://user-images.githubusercontent.com/90653423/167972773-e7b8243c-fbda-4f8e-91e8-e564a900c9f2.jpg)
 ![IMG-4119](https://user-images.githubusercontent.com/90653423/167972775-d74dbfa7-1cc0-41d0-9417-5e182321eeb4.jpg)
+![IMG-4122](https://user-images.githubusercontent.com/90653423/167972769-fdb3df14-2bd4-4a57-9b3b-79311257dac0.jpg)
 
