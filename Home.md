@@ -17,6 +17,10 @@
 9. 1 Bag of 4 HEX SHAFT, 5MM X 90MM
 10. 1 Bag of 10 SLIM SHAFT COLLAR
 11. 1.5MM ALLEN WRENCH
+12. 1 Bag of 4 M3 STANDOFF, 60MM
+13. 1 Bag of 2 BATTERY HOLDER PLATE
+14. 4 M3 x 20MM HEX CAP SCREWS
+15. 1 CONTROL HUB
 
 # Build Instructions
 1. Attach 1 15mm gearbox motion bracket to center of each 15mm extrusion - 150m - 45degree ends using M3-8mm screws with nylock m3 nuts. Assemble triangle frame using 3x extrusion assemblies and 6x 60-degree brackets. Attach using M3-8mm screws with nylock m3 nuts.
@@ -29,3 +33,7 @@
 3. Put a hex shaft, 5mm x 90mm in each motor. On the inside end of the shaft place a slim shaft collar and tighten it using 1.5mm allen wrench. On the outside, attach 2 90mm omni wheels offset from each other. On the very outside of the shaft place another slim shaft collar and tighten.
 ![IMG-4122](https://user-images.githubusercontent.com/90653423/167972769-fdb3df14-2bd4-4a57-9b3b-79311257dac0.jpg)
 
+4. Start with lining up 4 m3 x 8mm screws on the extrusion (See Image 1). Then place 1 battery holder plate over the screws and put a nylock m3 nut on each screw. Then attach an m3 standoff in each corner of the battery plate using an m3 8mm screw. After that, attach the control hub to the standoffs using 4 m3 x 20mm hex cap screws.
+![image](https://user-images.githubusercontent.com/90653423/168196046-283df8e2-b7c9-4b29-a3f3-6f9990d87d17.png)
+![image](https://user-images.githubusercontent.com/90653423/168196233-39c89e23-73c2-48e9-8042-7b3f8f9133ba.png)
+![image](https://user-images.githubusercontent.com/90653423/168196433-2554697f-53db-4cde-be2f-f9c29c748912.png)
