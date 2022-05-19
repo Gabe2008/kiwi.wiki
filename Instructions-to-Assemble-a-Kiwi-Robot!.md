@@ -1,4 +1,3 @@
-# Instructions to Assemble Kiwi Robot!
 ![image](https://user-images.githubusercontent.com/90653423/167327066-6438d5d2-1b67-4a97-81ee-de0e15aeb830.png)
 
 ## What You Need
