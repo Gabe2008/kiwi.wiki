@@ -1,7 +1,7 @@
-## Instructions to Assemble Kiwi Robot!
+# Instructions to Assemble Kiwi Robot!
 ![image](https://user-images.githubusercontent.com/90653423/167327066-6438d5d2-1b67-4a97-81ee-de0e15aeb830.png)
 
-# What You Need
+## What You Need
 ![image](https://user-images.githubusercontent.com/90653423/167327531-6742a111-076d-4ccf-b11d-6702251d1a8e.png)
 
 1. 5.5mm nut driver [https://www.revrobotics.com/rev-41-1119/](https://www.revrobotics.com/rev-41-1119/)
@@ -20,7 +20,7 @@
 14. 4 M3 x 20MM HEX CAP SCREWS
 15. 1 CONTROL HUB
 
-# Build Instructions
+## Build Instructions
 1. Attach 1 15mm gearbox motion bracket to center of each 15mm extrusion - 150m - 45degree ends using M3-8mm screws with nylock m3 nuts. Assemble triangle frame using 3x extrusion assemblies and 6x 60-degree brackets. Attach using M3-8mm screws with nylock m3 nuts.
 ![image](https://user-images.githubusercontent.com/90653423/167327293-fa4a5efe-2847-498c-982d-7682e07e32a3.png)
 
@@ -41,5 +41,5 @@
 6. Plugin wires! m1 is port 0, m2 is port 1, and m3 is port 2! Configure motors in software using the setup shown below.
 ![IMG-4171](https://user-images.githubusercontent.com/90653423/169182101-fa2ca264-7ee6-4591-859a-dac9c569dedf.jpg)
 
-# Set Up Program
+## Set Up Program
 1. Download these files from the code page, **KiwiDrive.java**, **KiwiDrivingExample.java**, and **core_2_0_1.aar**. Upload files to onbot java.
