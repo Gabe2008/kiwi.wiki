@@ -1,7 +1,5 @@
-# Instructions to Assemble Kiwi Robot!
-
+## Instructions to Assemble Kiwi Robot!
 ![image](https://user-images.githubusercontent.com/90653423/167327066-6438d5d2-1b67-4a97-81ee-de0e15aeb830.png)
-
 
 # What You Need
 ![image](https://user-images.githubusercontent.com/90653423/167327531-6742a111-076d-4ccf-b11d-6702251d1a8e.png)
@@ -39,3 +37,9 @@
 
 5. Attach an m3 standoff in each corner of the battery plate using an m3 8mm screw. After that, attach the control hub to the standoffs using 4 m3 x 20mm hex cap screws.
 ![image](https://user-images.githubusercontent.com/90653423/168196433-2554697f-53db-4cde-be2f-f9c29c748912.png)
+
+6. Plugin wires! m1 is port 0, m2 is port 1, and m3 is port 2! Configure motors in software using the setup shown below.
+![IMG-4171](https://user-images.githubusercontent.com/90653423/169182101-fa2ca264-7ee6-4591-859a-dac9c569dedf.jpg)
+
+# Set Up Program
+1. Download these files from the code page, **KiwiDrive.java**, **KiwiDrivingExample.java**, and **core_2_0_1.aar**. Upload files to onbot java.
